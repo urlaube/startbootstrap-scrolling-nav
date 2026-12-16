@@ -7,7 +7,7 @@
     theme.
 
     @package urlaube\startbootstrap-scrolling-nav
-    @version 0.7a5
+    @version 0.7a6
     @author  Yahe <hello@yahe.sh>
     @since   0.1a0
   */
@@ -157,7 +157,7 @@
 
       // do not set a canonical URI on error
       if (ErrorHandler::class !== Handlers::getActive()) {
-        $result = value(Main::class, URI);
+        $result = absoluteurl(value(Main::class, URI));
       }
 
       return $result;

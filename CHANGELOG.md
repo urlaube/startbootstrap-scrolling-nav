@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7a6 (16.12.2026)
+### Bugfixes
+* use absolute URL for canonical meta tag
+
 ## 0.7a5 (24.04.2026)
 ### Bugfixes
 * introduce image max-width
